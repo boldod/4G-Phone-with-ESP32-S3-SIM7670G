@@ -1,4 +1,6 @@
 4G Phone with ESP32-S3-SIM7670G
+<img width="1978" height="1114" alt="image" src="https://github.com/user-attachments/assets/234b4158-b6ad-424d-9518-541c36652449" />
+
 
 Description: A custom-built 4G LTE smartphone powered by the ESP32-S3. This device is designed to function as a regular phone. 
 
