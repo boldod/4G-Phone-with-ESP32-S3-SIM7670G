@@ -25,20 +25,20 @@ Assembly Instructions:
 3D Print: Print the chassis using any material with gyroid infill.
 Material suggested: ASA or PLA+(I suggest ASA for the better heat tolerance specs, but haven't used it since i use an ELEGOO Neptune 4)
 
-Wiring: Built to be modular, just connect the 18650 battery to both boards and connect the two boards through UART( wire included with screen I chose).
+Wiring: Built to be modular, just connect the 18650 battery to both boards and connect the two boards through UART( wire included with screen I chose). Also use the PCB file(2) above, it works as an expansion board.
 
 Software: Flash the respective codes in /src(coming soon) to the two ESP32-S3s using the Arduino IDE.
 
 Bill of Materials:
 
 Component	              Cost(AED)	       Cost(USD)	    Link
-Hosyond 2.8'' Screen	  79.29	           21.60490463	  https://amzn.eu/d/0iEEv7Ig
-ESP32-S3 SIM7670G	      179.79	         48.99	        https://www.waveshare.com/esp32-s3-sim7670g-4g.htm
+Hosyond 2.8'' Screen	  95.45            25.99      	  https://www.waveshare.com/esp32-s3-touch-lcd-2.8.htm?sku=27690
+ESP32-S3 SIM7670G	      187.26	         50.99	        https://www.waveshare.com/esp32-s3-sim7670g-4g.htm
 32GB Storage SD Card	  16	             4.359673025	  https://amzn.eu/d/0a1YgC0N
 3.7V 3200mAH Battery	  0(already have)  0	            (already have)
-Capacitative Stylus	    2.00	           0.5449591281	  https://www.amazon.in/dp/B0FHW2K49G?psc=1&ref_=cm_sw_r_cp_ud_ct_RA1AZJE9ZNZMSNYY2FQ9_8
-Delivery & Tax	        50.1689	         13.67	        NA
-Total	                  327.25	         89.04      	  NA
+Capacitative Stylus	    0.00	           0          	  (already have)
+Delivery & Tax	        51.41 	         14.00	        NA
+Total	                  327.25	         90.98       	  NA
 
 (If you are trying to replicate this project, you can definitely change the parts as long as they are functional and good enough for the project.)
 (I have made two variants of this project, one uses a PCB and one doesn't, at first I will be using the version without a PCB. If you find the version with the PCB better, you can definitely use it. Just remember to replace the SIM7670G with this(as it uses EC200U rather than SIM7670G: 
