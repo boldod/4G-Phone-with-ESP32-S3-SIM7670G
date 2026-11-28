@@ -34,13 +34,13 @@ Bill of Materials:
 Component	              Cost(AED)	       Cost(USD)	    Link
 Waveshare 2.8'' Screen  95.45            25.99      	  https://www.waveshare.com/esp32-s3-touch-lcd-2.8.htm?sku=27690
 ESP32-S3 SIM7670G	      187.26	         50.99	        https://www.waveshare.com/esp32-s3-sim7670g-4g.htm
-32GB Storage SD Card	  16	             4.359673025	  https://amzn.eu/d/0a1YgC0N
+32GB Storage SD Card	  28.25	           7.69       	  https://amzn.eu/d/0a1YgC0N
 3.7V 3200mAH Battery	  0(already have)  0	            (already have)
 Capacitative Stylus	    0.00	           0          	  (already have)
 Delivery & Tax	        51.41 	         14.00	        NA
-Total	                  327.25	         90.98       	  NA
+Total	                  362.37	         98.67       	  NA
 
 (If you are trying to replicate this project, you can definitely change the parts as long as they are functional and good enough for the project.)
-(I have made two variants of this project, one uses a PCB and one doesn't, at first I will be using the version without a PCB. If you find the version with the PCB better, you can definitely use it. Just remember to replace the SIM7670G with this(as it uses EC200U rather than SIM7670G: 
+(I have made this project capable of running without my custom PCB, at first I will be using the version without a PCB. If you find the version with the PCB better, you can definitely use it. Just remember to replace the SIM7670G with this as it uses EC200U rather than SIM7670G: 
 
 https://evelta.com/7semi-esp32-s3-ec200u-4g-lte-cat-1-wifi-bluetooth-gnss-iot-smart-modem/?sku=004-DC-10120&utm_campaign=PMax_7Semi_Brand&utm_source=google&utm_medium=cpc&utm_matchtype=&utm_term=&adgroupid=&gc_id=21448253640&h_ad_id=&gad_source=1&gad_campaignid=21448255362&gbraid=0AAAAADwtsXniiHdx4kQmTVuiIV6Tp6DU1&gclid=CjwKCAjwyuDTBhB-EiwANCQhLGBQXLIfmObVwrfRuaRKQDc5tHNnd7hCKBzqb87wfotB9UMXs5gdgRoCigwQAvD_BwE)
