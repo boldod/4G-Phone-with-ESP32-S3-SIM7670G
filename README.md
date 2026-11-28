@@ -32,7 +32,7 @@ Software: Flash the respective codes in /src to the two ESP32-S3s using the Ardu
 Bill of Materials:
 
 Component	              Cost(AED)	       Cost(USD)	    Link
-Hosyond 2.8'' Screen	  95.45            25.99      	  https://www.waveshare.com/esp32-s3-touch-lcd-2.8.htm?sku=27690
+Waveshare 2.8'' Screen  95.45            25.99      	  https://www.waveshare.com/esp32-s3-touch-lcd-2.8.htm?sku=27690
 ESP32-S3 SIM7670G	      187.26	         50.99	        https://www.waveshare.com/esp32-s3-sim7670g-4g.htm
 32GB Storage SD Card	  16	             4.359673025	  https://amzn.eu/d/0a1YgC0N
 3.7V 3200mAH Battery	  0(already have)  0	            (already have)
