@@ -27,7 +27,7 @@ Material suggested: ASA or PLA+(I suggest ASA for the better heat tolerance spec
 
 Wiring: Built to be modular, just connect the 18650 battery to both boards and connect the two boards through UART( wire included with screen I chose). Also use the PCB file(2) above, it works as an expansion board.
 
-Software: Flash the respective codes in /src(coming soon) to the two ESP32-S3s using the Arduino IDE.
+Software: Flash the respective codes in /src to the two ESP32-S3s using the Arduino IDE. Please note that since it is a Dual MCU Architecture, you must flash the right code to the right MCU
 
 Bill of Materials:
 
