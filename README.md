@@ -40,7 +40,7 @@ Bill of Materials:
 | Electret Microphone | 0 | 0 | (already have) |
 | 16GB Storage SD Card | 0 | 0 | (already have) |
 | 3.7V 3200mAH Battery | 0 | 0 | (already have) |
-| Total | 336.07 | 47.42 | NA |
+| Total | 174.15 | 47.42 | NA |
 
 (If you are trying to make this project, you can definitely change the parts as long as they are functional and good enough for the project.)
 (I have made this project capable of running without my custom PCB, at first I will be building the version without a PCB. If you find the version with the PCB better, you can definitely use it. Just remember to replace the A7670E with this as it uses A7670E rather than SIM7670G: 
