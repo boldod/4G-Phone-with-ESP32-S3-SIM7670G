@@ -2,18 +2,18 @@
 <img width="1978" height="1114" alt="image" src="https://github.com/user-attachments/assets/234b4158-b6ad-424d-9518-541c36652449" />
 
 
-Description: A custom-built 4G LTE smartphone powered by the ESP32-S3. This device is designed to function as similar to a regular phone as possible. 
+Description: A custom-built 4G LTE smartphone powered by the ESP32. This device is designed to function as similar to a regular phone as possible. 
 
 Why I made it:
 Regular Smartphones are a distraction from our daily life and routine, we tend to keep watching it for the dopamine aspect, additionally, the software and OS not being open source leaves us vulnerable to trackers, etc. With an open source OS and code, we have complete freedom and privacy, and are aware of where our data is being used.
 
 Features:
 
-4G LTE connectivity (SIM7670G)
+4G LTE connectivity (A7670E)
 
-2.8" Capacitive Touch Display
+2.8" Resistive Touch Display
 
-Camera and audio
+Audio
 
 Custom 3D printed chassis
 
@@ -26,7 +26,7 @@ Assembly Instructions:
 Material suggested: ASA or PLA+(I suggest ASA for the better heat tolerance specs, but haven't used it since i use an ELEGOO Neptune 4)
 
 
-Wiring: Built to be modular, just connect the 18650 battery to the A7670E board and connect the two boards through UART with wires. Also use the PCB file(2) above, it works like an expansion board.
+Wiring: Built to be modular, just connect the 18650 battery to the A7670E board and connect the two boards through UART with wires. Also use the PCB file(2) above, it works like an expansion board if using PCB version.
 
 Software: Flash the respective codes in /src to the two ESP32-S3s using the Arduino IDE. Please note that since it is a Dual MCU Architecture, you must flash the right code to the right MCU
 
